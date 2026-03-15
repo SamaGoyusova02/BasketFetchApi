@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="src/output.css" rel="stylesheet">
+</head>
+    <header>
+        <div id="overlay"  class="fixed inset-0 bg-black opacity-0 pointer-events-none z-10 transition-opacity duration-300"></div>
+        <!--Menubar-->
+        <div id="menubar" class="bg-[#3eaec7] w-[250px] h-[100vh] px-5 fixed left-[-100%] z-15 opacity-[.9]">
+            <div  onclick="closemenu()" class="flex justify-end pt-4"><i class="fa-solid fa-xmark text-xl text-white"></i></div>
+             <ul class="flex flex-col justify-center  gap-3 text-white font-[500] pt-7">
+                <li class="bg-[#02385a] w-[180px] rounded-[10px] text-center pb-1">Home</li>
+                <li class="bg-[#02385a] w-[180px] rounded-[10px] text-center pb-1">About</li>
+                <li class="bg-[#02385a] w-[180px] rounded-[10px] text-center pb-1">Contact</li>
+                <li class="bg-[#02385a] w-[180px] rounded-[10px] text-center pb-1">Women</li>
+                <li class="bg-[#02385a] w-[180px] rounded-[10px] text-center pb-1">Men</li>
+                <li class="bg-[#02385a] w-[180px] rounded-[10px] text-center pb-1">Kids</li>
+            </ul>
+        </div>
+        
+        <div class=" bg-gradient-to-r from-[#3eaec7] via-[#26668c] to-[#02385a] flex justify-around items-center fixed top-0 w-full z-10 ">
+            <img class="w-[60px]" src="logo.png" alt="logo"/>
+            <ul class="flex hidden md:flex lg:flex justify-center items-center gap-6 text-white font-[500]">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>Women</li>
+                <li>Men</li>
+                <li>Kids</li>
+            </ul>
+          <div class="flex gap-3 justify-center items-center">
+              <p class="relative ">
+                <i onclick="opensebet()" class="fa-solid fa-cart-shopping text-[1.8em] text-[#3eaec7]"></i>
+                <span id="productsayi" class="absolute bg-white text-[#02385a] w-[12px] h-[12px] rounded-[50%] flex justify-center items-center text-[.7em] right-0 top-0 ">0</span>
+            </p>
+             <p  onclick="openmenu()" class="flex md:hidden lg:hidden"><i id="mark" class="fa-solid fa-bars text-2xl text-[#3eaec7] "></i></p>
+          </div>
+           
+        </div>
+       
+    </header>
+
+    <main>
+        
+            <div id="modal" class="hidden">
+                <div
+                    class="fixed inset-0 p-4 flex flex-wrap justify-center items-center w-full h-full z-[1000] before:fixed before:inset-0 before:w-full before:h-full before:bg-[rgba(0,0,0,0.5)] overflow-auto">
+                    <div class="w-full max-w-lg bg-white shadow-lg rounded-3xl px-8 py-6 relative ">
+                         <div onclick="closesebet()" class="flex justify-end  gap-[150px]"> <i class="fa-solid fa-xmark text-2xl"></i></div>
+                        <div class="flex items-start">
+                            <div class="flex-1">
+                                <h3 class="text-slate-900 text-[22px] font-semibold">Shopping Basket</h3>
+                            </div>
+                        </div>
+                         <div id="inmodal" class="w-full flex flex-col gap-4 max-h-[60vh] overflow-y-auto">
+                    </div>
+                        
+                      <div id="totalpay" class="pt-6 flex justify-end text-[#276a8f] font-[500]"></div>
+                    </div>
+                    
+                </div>
+            </div>
+
+       
+
+
+        <div id="container" class="flex flex-col lg:flex-row flex-wrap gap-5 justify-center items-center pt-[80px] lg:pt-[90px]">
+       
+       </div>
+    </main>
+<body>
+    <script src="app.js"></script>
+</body>
+</html>
